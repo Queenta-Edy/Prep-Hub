@@ -1,0 +1,599 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    
+} 
+
+
+/* NAV BAR STARTS HERE */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    padding: 20px 40px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.5);
+    background-color: #e29608;
+}
+    
+nav {
+    /* background: teal; */
+    width: 100%;
+    height: 10%; 
+    position: fixed;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 40px; 
+    background-color: #d2d0d0;
+}
+
+nav ul {
+    align-items: center;
+    display: flex;
+    list-style: none;
+}
+
+nav ul li a {
+    color: #025555;
+    line-height: 50px;
+    padding: 12px 30px;
+    font-size: 17px;
+    text-decoration: none;
+    border-radius: 6px;
+    margin-right: 10px;
+}
+
+nav ul li a:hover {
+    background-color: #ffc75f;
+}
+
+nav .btn {
+    background-color: #025555;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 5px;
+}
+
+.logo{
+    display: inline-block;
+    text-decoration: none;
+}
+
+.logo img{
+    height: 50px;
+    width: auto;
+    display: block;
+}
+
+/* NAV BAR ENDS HERE */
+
+
+/* HOMEPAGE STARTS HERE*/
+
+
+.hero-page {
+    display: flex;
+    align-items: center;
+    justify-content: left;
+    color: #025555;
+    text-align: center;
+    padding: 10rem 6rem;
+    height: 100vh;
+    width: 100%;
+    background-image: url(https://images.pexels.com/photos/7283630/pexels-photo-7283630.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.hero-page h2 {
+    font-size: 3.5rem;
+    margin-bottom: 1rem;
+    line-height: 0.2;
+}
+
+.hero-content {
+    max-width: 800px;
+    line-height: 1.5;
+}
+
+.hero-content p {
+    font-size: 1.8rem;
+    margin-bottom: 1rem;
+    color: #3c3b3b;
+}
+
+.primary {
+    background-color: #ffc75f;
+    color: #025555;
+    padding: 0.75rem 1.5rem;
+    text-decoration: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+.secondary {
+    background-color: #025555;
+    color: white;
+    padding: 0.75rem 1.5rem;
+    text-decoration: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+/* HOMEPAGE ENDS HERE
+
+
+/* EXPLORE PAGE STARTS HERE */
+
+.Explore {
+    padding: 1.5rem 2rem;
+    background-color: #fff;
+    text-align: center;
+}
+
+.Explore .content{
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+
+.Explore .Intro h3{
+    text-align: center;
+    font-size: 20px;
+    margin-bottom: 30px;
+    color: #025555;
+}
+
+/* make the featuers in horizontal position */
+.Explore .features{
+    list-style: none;
+    padding: 10px 0;
+    display: flex;
+    flex-direction: row;
+    gap: 30px;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    margin: 0;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.Explore .features li:hover {
+    transform: translateY(-5px); 
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
+}
+
+/* for the items inside the explore feature boxes */
+.Explore .features li{
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border: 1px solid #ddd;
+   
+}
+
+.Explore .features img{
+    width: 100px;
+    height: 100px;
+    object-fit: contain;
+    margin-bottom: 15px;
+}
+
+.Art-course h3, .Finance-course h3, .Language-course h3{
+    font-size: 20px;
+    margin-bottom: 10px;
+    color: #025555;
+}
+
+.Art-course p, .Finance-course p, .Language-course p{
+    font-size: 16px;
+    margin-bottom: 10px;
+    color: #3c3b3b;
+    text-align: center;
+}
+
+
+.cta{
+    margin-top: auto;
+}
+
+.Continue.button{
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #ffc75f;
+    color: #025555;
+    font-weight: bold;
+    text-decoration: none;
+    border-radius: 6px;
+    transition: background-color 0.3s ease;
+}
+
+.Continue.button:hover{
+    background-color: #e29608;
+}
+/* EXPLORE PAGE ENDS HERE */
+
+
+
+/* TESTIMONIAL PAGE */
+.Testimonial_image {
+    padding: 1.5rem 2rem;
+    background: #5a5959;
+    text-align: center;
+}
+
+.Testimonial_image .testimonials{
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+
+.Testimonial_image h3{
+    text-align: center;
+    font-size: 20px;
+    margin-bottom: 30px;
+    color: #ffc75f;
+}
+
+/* make the featuers in horizontal position */
+ .Testimonial_image ul{
+    list-style: none;
+    padding: 10px 0;
+    display: flex;
+    flex-direction: row;
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* to make the images in the feature boxes to fill the boxes */
+.Testimonial_image ul li{
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center; 
+    position: relative; 
+    width: 200px;
+    height: 300px;
+    overflow: hidden;
+    flex: 1 1 calc(33.333% - 30px);  
+    max-width: calc(33.333% - 30px);
+}
+    
+.Testimonial_image ul img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.Testimonial_image ul li .overlay {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: rgba(0,0,0,0.6);
+    
+    padding: 10px;
+    text-align: center;
+}
+
+.Testimonial_image ul li blockquote {
+    font-size: 14px;
+    margin: 0;
+    font-style: normal;
+    color: white;
+}
+.name, .johnson, .teacher, .coach{
+    font-size: 13px;
+    margin-bottom: 5px;
+    color: #ffc75f;
+}
+
+/* the ABOUT PAGE STYLING STARTS HERE */
+
+#content-wrap{
+    padding: 100px 5%;
+    flex: 1;
+    color: #333;
+    line-height: 1.6;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+#content-wrap h1{
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+    color: #025555;
+    padding: 0 200px;
+    
+}
+
+#content-wrap h2{
+    font-size: 2rem;
+    font-weight: 600;
+    margin-bottom: 0.5em;
+    margin-top: 0.5em;
+    color: #025555;
+    padding: 0 200px;
+}
+
+#content-wrap p{
+    font-size: 1.1rem;
+    margin-bottom: 1.5rem;
+}
+
+
+
+/* COURSES PAGE STYLING STARTS HERE */
+.courses-page-section {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 2rem 5%;
+    text-align: center;
+}
+
+.courses-page-section h1 {
+    font-size: 2.5rem;
+    color: #025555;
+    margin-bottom: 0.5rem;
+}
+
+.courses-page-section p {
+    font-size: 1.2rem;
+    color: #5a5959;
+    margin-bottom: 2rem;
+}
+
+/* Putting the course cards in a Grid layout */
+.Courses-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); 
+    gap: 30px; 
+}
+
+/* Styling for each course card */
+.course-card {
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.course-card:hover {
+    transform: translateY(-5px); 
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
+}
+
+.card-icon img {
+    width: 80px;
+    height: 80px;
+    margin-bottom: 15px;
+}
+
+.card-content h3 {
+    font-size: 1.5rem;
+    color: #025555;
+    margin-bottom: 10px;
+}
+
+.card-content p {
+    font-size: 1rem;
+    color: #3c3b3b;
+    margin-bottom: 20px;
+}
+
+.btn-card {
+    background-color: #ffc75f;
+    color: #025555;
+    padding: 12px 24px;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+.btn-card:hover {
+    background-color: #e29608;
+}
+
+
+/* FORM STYLING STARTS HERE */
+.form-page {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 120px 0;
+    flex-direction: column;
+}
+
+.form {
+    background-color: rgba(0, 0, 0, 0.6);
+    padding: 40px;
+    max-width: 600px;
+    width: 100%;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+body.Form {
+    background-image: url(https://images.pexels.com/photos/7283630/pexels-photo-7283630.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+form h1 {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 10px;
+    color: #ffc75f;
+}
+
+form h2 {
+    text-align: center;
+    font-size: 18px;
+    margin-bottom: 30px;
+    color: #fff;
+}
+
+label {
+    font-weight: 550;
+    display: block;
+    margin-bottom: 6px;
+    color: #ffff;
+}
+
+input [type="text"], select, textarea {
+    width: 100%;
+    padding: 10px 12px;
+    margin-bottom: 10px;
+    border: 1px solid #3c3b3b;
+    border-radius: 8px;
+    font-size: 14px;
+    transition: border 0.3s;
+}
+
+input [type="text"]:focus, select:focus, textarea:focus {
+    border-color: #ffc75f;
+    outline: none;
+}
+
+input[type="radio"], input[type="checkbox"] {
+    margin-right: 8px;
+}
+
+textarea {
+    resize: vertical;
+}
+
+.submit input[type="submit"] {
+    background-color: #e82020;
+    color: #fff;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    width: 100%;
+    transition: background-color 0.3s;
+}
+
+.submit input[type="submit"]:hover {
+    background-color: #ffc75f;
+}
+
+/* to make it responsive */
+
+@media (max-width: 600px) {
+    .form {
+        padding: 25px 20px;
+    }
+
+    form h1 {
+        font-size: 26px;
+    }
+
+    form h2 {
+        font-size: 16px;
+    }
+
+    input[type="text"], select, textarea {
+        font-size: 15px;
+    }
+
+    .submit input[type="submit"] {
+        font-size: 15px;
+        padding: 10px 16px;
+    }
+}
+
+
+/* FOOTER STARTS HERE */
+
+.footer{
+    background-color: #d2d0d0;
+    color: #fff;
+    padding: 20px 60px;
+    display: flex;
+    font-family: Arial,  sans-serif;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 60px;
+}
+
+.footer div {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    min-width: 150px;
+   
+}
+
+.footer a{
+    display: block;
+    text-decoration: none;
+    font-size: 1rem;
+    color: #3c3b3b;
+    transition: color 0.3s ease;
+}
+
+.footer a:hover{
+    text-decoration: underline;
+    color: #fff;
+}
+
+.footer div::before {
+    content: attr(class);
+    font-weight: bold;
+    font-size: 1.1rem;
+    color: #025555;
+    margin-bottom: 10px;
+    text-transform: capitalize;
+}
+
+/* Responsive tweaks */
+@media (max-width: 768px) {
+    .footer {
+        flex-direction: column;
+        align-items: center;
+        padding: 40px 20px;
+        gap: 40px;
+    }
+    .footer div {
+        align-items: center;
+        text-align: center;
+    }
+}
+
+/* FOOTER ENDS HERE */
